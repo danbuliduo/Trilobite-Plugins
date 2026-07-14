@@ -1,0 +1,10 @@
+{
+  "name": "trilobite-multi-platform-video-metadata-extractor",
+  "author": "@Trilobite",
+  "module": "source",
+  "version": "1.0.0",
+  "main": "index.js",
+  "abbreviation": "多平台短视频链接元数据提取",
+  "description": "从抖音、视频号链接快速提取视频标题、作者信息、播放量、点赞数、评论数、分享数、封面图、视频时长等基础元数据。支持多平台自动识别，无需登录即可获取公开数据。",
+  "tags": ["多平台", "短视频", "元数据", "链接解析"]
+}

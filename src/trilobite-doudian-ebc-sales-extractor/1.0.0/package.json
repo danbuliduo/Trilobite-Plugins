@@ -1,0 +1,10 @@
+{
+  "name": "trilobite-doudian-ebc-sales-extractor",
+  "author": "@Trilobite",
+  "module": "source",
+  "version": "1.0.0",
+  "main": "index.js",
+  "abbreviation": "京东电商商品销售数据获取",
+  "description": "从抖店电商罗盘提取店铺销售数据指标, 包括GMV、支付订单数、支付转化率、客单价、访客数、浏览量等已勾选核心经营指标。",
+  "tags": ["抖店", "兴趣电商", "销售数据"]
+}

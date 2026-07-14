@@ -1,0 +1,10 @@
+{
+    "name": "trilobite-jbp-variety-analysis-extractor",
+    "author": "@Trilobite",
+    "module": "source",
+    "version": "1.0.0",
+    "main": "index.js",
+    "abbreviation": "JBP品种分析数据提取",
+    "description": "从1药城(JBP)供应商后台自动提取品种分析数据。支持按日期范围筛选（单日/时间段），自动选择日期选择器并提取品种销量、商品信息等分析数据。",
+    "tags": ["1药城", "JBP", "品种分析", "销量数据", "数据提取", "医药电商"]
+  }

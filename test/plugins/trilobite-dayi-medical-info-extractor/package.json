@@ -1,0 +1,9 @@
+{
+  "name": "trilobite-dayi-medical-info-extractor",
+  "module": "source",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "@Trilobite",
+  "description": "从大医网(dayi.org.cn)提取疾病、药品等医疗信息的结构化数据，包括症状描述、病因、治疗方案、用药推荐等字段。支持批量关键词查询，自动处理翻页和新窗口跳转。",
+  "tags": ["医疗健康", "疾病库", "药品库", "大医网", "医学知识"]
+}

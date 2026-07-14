@@ -1,0 +1,10 @@
+{
+  "name": "trilobite-ysbang-cashcow-sales-extractor",
+  "author": "@Trilobite",
+  "module": "source",
+  "version": "1.0.0",
+  "main": "index.js",
+  "abbreviation": "药师帮摇钱树销售流水提取",
+  "description": "从药师帮供应商管理平台自动提取摇钱树销售流水数据。支持按日期范围筛选（单日/时间段），自动选择时间选择器并提取销售记录，包含商品ID、销量、销售额等关键指标。",
+  "tags": ["药师帮", "摇钱树", "销售流水", "数据提取", "电商"]
+}

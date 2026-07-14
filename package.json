@@ -1,0 +1,18 @@
+{
+  "name": "trilobite-plugins",
+  "version": "1.0.0",
+  "description": "Trilobite 插件仓库",
+  "scripts": {
+    "build": "node tri-build-plugins.js",
+    "upload:cos": "node tri-upload-repository-to-cos.js",
+    "tri-install:watch": "node test/tri-install-cli.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "archiver": "^7.0.1",
+    "axios": "^1.15.2",
+    "cos-nodejs-sdk-v5": "^2.15.4",
+    "dotenv": "^17.4.2",
+    "minimist": "^1.2.8"
+  }
+}

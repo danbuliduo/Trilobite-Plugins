@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-05-19T11:13:36.340Z",
+  "plugins": [
+    {
+      "id": "trilobite-dayi-medical-info-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.0.0",
+      "versions": ["1.0.0"],
+      "name": "trilobite-dayi-medical-info-extractor",
+      "description": "从大医网(dayi.org.cn)提取疾病、药品等医疗信息的结构化数据，包括症状描述、病因、治疗方案、用药推荐等字段。支持批量关键词查询，自动处理翻页和新窗口跳转。",
+      "tags": ["医疗健康", "疾病库", "药品库", "大医网", "医学知识"]
+    },
+    {
+      "id": "trilobite-doudian-ebc-sales-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.0.0",
+      "versions": ["1.0.0"],
+      "name": "trilobite-doudian-ebc-sales-extractor",
+      "description": "从抖店电商罗盘提取店铺销售数据指标, 包括GMV、支付订单数、支付转化率、客单价、访客数、浏览量等已勾选核心经营指标。",
+      "tags": ["抖店", "兴趣电商", "销售数据"]
+    },
+    {
+      "id": "trilobite-multi-platform-video-metadata-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.0.0",
+      "versions": ["1.0.0"],
+      "name": "trilobite-multi-platform-video-metadata-extractor",
+      "description": "从抖音、视频号链接快速提取视频标题、作者信息、播放量、点赞数、评论数、分享数、封面图、视频时长等基础元数据。支持多平台自动识别，无需登录即可获取公开数据。",
+      "tags": ["多平台", "短视频", "元数据", "链接解析"]
+    },
+    {
+      "id": "trilobite-ysbang-cashcow-sales-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.0.0",
+      "versions": ["1.0.0"],
+      "name": "trilobite-ysbang-cashcow-sales-extractor",
+      "description": "从药师帮供应商管理平台自动提取摇钱树销售流水数据。支持按日期范围筛选（单日/时间段），自动选择时间选择器并提取销售记录，包含商品ID、销量、销售额等关键指标。",
+      "tags": ["药师帮", "摇钱树", "销售流水", "数据提取", "电商"]
+    },
+    {
+      "id": "trilobite-jiuzhouheying-sales-detail-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.1.1",
+      "versions": ["1.0.0", "1.1.1"],
+      "name": "trilobite-jiuzhouheying-sales-detail-extractor",
+      "description": "从九州合盈平台自动提取销售明细数据。支持按日期范围筛选，提取订单编号、商品信息、销售数量、销售金额、补贴、毛利等完整销售明细。",
+      "tags": ["九州合盈", "销售明细", "订单管理", "数据提取", "电商"]
+    },
+    {
+      "id": "trilobite-jbp-variety-analysis-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.1.0",
+      "versions": ["1.0.0", "1.1.0"],
+      "name": "trilobite-jbp-variety-analysis-extractor",
+      "description": "从1药城(JBP)供应商后台自动提取品种分析数据。支持按日期范围筛选（单日/时间段），自动选择日期选择器并提取品种销量、商品信息等分析数据。",
+      "tags": ["1药城", "JBP", "品种分析", "销量数据", "数据提取", "医药电商"]
+    },
+    {
+      "id": "trilobite-qianduidui-sales-extractor",
+      "author": "@Trilobite",
+      "last_version": "1.0.0",
+      "versions": ["1.0.0"],
+      "name": "trilobite-qianduidui-sales-extractor",
+      "description": "从钱多多管理系统自动提取销售记录数据。支持按日期范围筛选，提取结算信息、订单信息、商品信息、价格信息等完整销售记录。",
+      "tags": ["钱多多", "销售记录", "商品管理", "数据提取", "医药"]
+    }
+  ]
+}

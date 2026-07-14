@@ -1,0 +1,10 @@
+{
+    "name": "trilobite-qianduidui-sales-extractor",
+    "author": "@Trilobite",
+    "module": "source",
+    "version": "1.0.0",
+    "main": "index.js",
+    "abbreviation": "钱多多销售记录提取",
+    "description": "从钱多多管理系统自动提取销售记录数据。支持按日期范围筛选，提取结算信息、订单信息、商品信息、价格信息等完整销售记录。",
+    "tags": ["钱多多", "销售记录", "商品管理", "数据提取", "医药"]
+}

@@ -1,0 +1,10 @@
+{
+    "name": "trilobite-jiuzhouheying-sales-detail-extractor",
+    "author": "@Trilobite",
+    "module": "source",
+    "version": "1.1.1",
+    "main": "index.js",
+    "abbreviation": "九州合盈销售明细提取",
+    "description": "从九州合盈平台自动提取销售明细数据。支持按日期范围筛选，提取订单编号、商品信息、销售数量、销售金额、补贴、毛利等完整销售明细。",
+    "tags": ["九州合盈", "销售明细", "订单管理", "数据提取", "电商"]
+}
